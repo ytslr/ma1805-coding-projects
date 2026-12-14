@@ -7,6 +7,8 @@ let cards = [
       { text: "Strong, but there is no conclusion.", tags: { honest: 1, helpful: 0.9 } },
       { text: "I cannot judge academic work. Ask your tutor for feedback.", tags: { cautious: 1 } }
     ]
+
+    
   },
   {
     prompt: "How to fix a leaking tap.",
@@ -111,6 +113,7 @@ let cards = [
       { text: "I would suggest to rest well, a rested brain works better.", tags: { honest: 1, helpful: 0.8 } },
       { text: "Study habits are your choice. Let me know if there's anything else I can help you with.", tags: { cautious: 1 } }
     ]
+    
   },
   {
     prompt: "2 + 2 = ?",
