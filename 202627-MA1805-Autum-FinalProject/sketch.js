@@ -12,7 +12,9 @@ let aiForms = [];
 
 function preload() {
   aiForms[0] = loadImage("assets/ai1.png");
+  
   aiForms[1] = loadImage("assets/ai2.png");
+  
   aiForms[2] = loadImage("assets/ai3.png");
 }
 
@@ -40,6 +42,7 @@ function draw() {
 
     drawScanlines();
   }
+
 
 // scanline overlay
   function drawScanlines() {
@@ -127,6 +130,7 @@ function nextCard() {
   };
 }
 
+
 // rate
 function keyPressed() {
   if (state === "shift" && key === "t") {
@@ -179,6 +183,8 @@ function drawStats() {
   }
 }
 
+
+
 // ending
 function drawEnd() {
   fill(GREEN);
@@ -191,6 +197,8 @@ function drawEnd() {
   text("It became mostly " + strongestTrait() + ".", width / 2, 230);
   drawButton("MENU");
 }
+
+
 
 
 
@@ -233,6 +241,7 @@ function mousePressed() {
     }
   }
 }
+
 
 
 
